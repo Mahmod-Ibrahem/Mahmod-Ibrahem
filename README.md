@@ -24,24 +24,39 @@ using design patterns such as:
 
 ---
 
-### 🛠 Tech Stack
+🛠 Tech Stack
 
-#### **Frontend**
-| Vue.js | Inertia.js | Tailwind CSS | Vite |
-|-------|------------|--------------|------|
-| ![](https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white) | ![](https://img.shields.io/badge/Inertia.js-593D88?style=for-the-badge) | ![](https://img.shields.io/badge/TailwindCSS-38b2ac?style=for-the-badge&logo=tailwindcss&logoColor=white) | ![](https://img.shields.io/badge/Vite-646cff?style=for-the-badge&logo=vite&logoColor=white) |
+Frontend
 
-#### **Backend**
-| Laravel | REST APIs | Authentication | Queues & Jobs |
-|--------|-----------|----------------|----------------|
-| ![](https://img.shields.io/badge/Laravel-f9322c?style=for-the-badge&logo=laravel&logoColor=white) | ![](https://img.shields.io/badge/REST%20API-0052CC?style=for-the-badge) | ![](https://img.shields.io/badge/Sanctum%20%7C%20JWT-2C8EBB?style=for-the-badge) | ![](https://img.shields.io/badge/Queue%20Workers-301934?style=for-the-badge) |
+Building single-page applications using Vue.js and Inertia.js to create smooth user experiences.
 
-#### **Databases**
-| MySQL | PostgreSQL |
-|------|------------|
-| ![](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white) | ![](https://img.shields.io/badge/PostgreSQL-0064a5?style=for-the-badge&logo=postgresql&logoColor=white) |
+Styling modern, responsive layouts with Tailwind CSS.
 
-#### **Tools**
-| Git & GitHub | Linux | Docker (Basics) |
-|--------------|-------|----------------|
-| ![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) | ![](https://img.shields.io/badge/Linux-333?style=for-the-badge&logo=linux&logoColor=white) | ![](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white) |
+Using Vite for fast development builds and optimized bundling.
+
+Backend
+
+Developing RESTful APIs and full-stack applications with Laravel.
+
+Implementing secure authentication & authorization using:
+Sanctum, JWT, API Tokens, and Role & Permission systems.
+
+Applying clean code architecture with Repository Pattern, Service Layer, and Dependency Injection.
+
+Handling background jobs and scheduling using Laravel Queues & Workers.
+
+Databases
+
+Designing relational database schemas and optimizing queries using:
+
+MySQL
+
+PostgreSQL
+
+Improving performance through indexing, caching, and efficient query structure.
+
+Tools & DevOps
+
+Version control and collaborative workflows using Git & GitHub.
+
+Basic containerization and environment management with Docker.
